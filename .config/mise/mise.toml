@@ -8,7 +8,7 @@ hadolint = "2.16.1"
 shellcheck = "0.12.0"
 
 # Node packages
-node = "24.24.0"
+node = "26.15.0"
 bun = "1.4.5"
 
 "npm:commitlint" = "21.3.0"
